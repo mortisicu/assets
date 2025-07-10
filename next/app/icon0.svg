@@ -1,0 +1,37 @@
+<!-- Copyright (c) 2025 mortis.icu. All rights reserved. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512">
+  <defs>
+    <linearGradient id="e">
+      <stop offset="0" style="stop-color:#f5fbfe;stop-opacity:1"/>
+      <stop offset="1" style="stop-color:#0faef3;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="d">
+      <stop offset="0" style="stop-color:#ffd800;stop-opacity:1"/>
+      <stop offset="1" style="stop-color:#ff6a00;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="c">
+      <stop offset="0" style="stop-color:#eaabf3;stop-opacity:1"/>
+      <stop offset="1" style="stop-color:#0026ff;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="b">
+      <stop offset="0" style="stop-color:#b800ee;stop-opacity:1"/>
+      <stop offset="1" style="stop-color:red;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="a">
+      <stop offset="0" style="stop-color:#b800ee;stop-opacity:1"/>
+      <stop offset="1" style="stop-color:red;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient xlink:href="#a" id="g" x1="250" x2="250" y1="375.75" y2="224" gradientUnits="userSpaceOnUse"/>
+    <linearGradient xlink:href="#b" id="i" x1="250" x2="250" y1="375.504" y2="224.004" gradientUnits="userSpaceOnUse"/>
+    <linearGradient xlink:href="#c" id="h" x1="250" x2="250" y1="306.375" y2="63.636" gradientUnits="userSpaceOnUse"/>
+    <linearGradient xlink:href="#d" id="f" x1="231.531" x2="250.004" y1="478.031" y2="280.813" gradientUnits="userSpaceOnUse"/>
+    <linearGradient xlink:href="#e" id="j" x1="227.813" x2="284.188" y1="177.813" y2="177.813" gradientTransform="matrix(.99298 0 0 1.20062 -4.203 -60.902)" gradientUnits="userSpaceOnUse"/>
+  </defs>
+  <g style="display:inline" transform="rotate(45 569.89 175.957) scale(1.67145)">
+    <path d="M209.805 280.805c-44.902 113.844 22.787 96.464 21.726 197.226 24.5-59.25 45.122-7.207 52.031-67 2.836-32.28-15.58-31.935 6.295-86.31 5.038-24.307-5.084-36.584-5.084-36.584z" style="display:inline;fill:url(#f);fill-opacity:1;stroke:none;stroke-width:4;stroke-dasharray:none;stroke-opacity:1"/>
+    <path d="M194.645 224.004C101.66 289.41 170.175 375.5 170.175 375.5s-4.172-68.733 37.548-98.078h84.556C334 306.767 329.826 375.5 329.826 375.5s68.514-86.087-24.465-151.494l-55.357-.002z" style="fill:url(#g);fill-opacity:1;stroke:none;stroke-width:4;stroke-dasharray:none;stroke-opacity:1"/>
+    <path d="M250 63.637c-51.972 45.785-59.92 133.07-53.557 186.369 16.875 59.5 53.557 56.342 53.557 56.342s36.682 3.158 53.557-56.342c6.364-53.298-1.585-140.584-53.557-186.37Z" style="display:inline;fill:url(#h);fill-opacity:1;stroke:none;stroke-width:4;stroke-dasharray:none;stroke-opacity:1"/>
+    <path d="M250 224c-35.364 35.364-34.467 115.278 0 151.504 34.467-36.226 35.364-116.14 0-151.504Z" style="display:inline;fill:url(#i);fill-opacity:1;stroke:none;stroke-width:4;stroke-dasharray:none;stroke-opacity:1"/>
+    <ellipse cx="250.001" cy="152.583" rx="26.004" ry="31.441" style="display:inline;fill:url(#j);fill-opacity:1;stroke:none;stroke-width:4.36751;stroke-dasharray:none;stroke-opacity:1"/>
+  </g>
+</svg>
