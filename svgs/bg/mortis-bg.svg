@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
+
 <!-- Copyright (c) 2025 mortis.icu. All rights reserved. -->
 
 <svg
@@ -8,7 +9,7 @@
    width="512"
    height="512"
    viewBox="0 0 512 512"
-   sodipodi:docname="mortis.svg"
+   sodipodi:docname="mortis-bg.svg"
    inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
    inkscape:export-filename="mortis.png"
    inkscape:export-xdpi="96"
@@ -28,7 +29,7 @@
          offset="0"
          id="stop30" />
       <stop
-         style="stop-color:#0faef3;stop-opacity:1;"
+         style="stop-color:#88c0d0;stop-opacity:1;"
          offset="1"
          id="stop31" />
     </linearGradient>
@@ -36,7 +37,7 @@
        id="linearGradient26"
        inkscape:collect="always">
       <stop
-         style="stop-color:#ffd800;stop-opacity:1;"
+         style="stop-color:#ebcb8b;stop-opacity:1;"
          offset="0"
          id="stop26" />
       <stop
@@ -48,11 +49,11 @@
        id="linearGradient24"
        inkscape:collect="always">
       <stop
-         style="stop-color:#eaabf3;stop-opacity:1;"
+         style="stop-color:#8fbcbb;stop-opacity:1;"
          offset="0"
          id="stop24" />
       <stop
-         style="stop-color:#0026ff;stop-opacity:1;"
+         style="stop-color:#5e81ac;stop-opacity:1;"
          offset="1"
          id="stop25" />
     </linearGradient>
@@ -60,7 +61,7 @@
        id="linearGradient22"
        inkscape:collect="always">
       <stop
-         style="stop-color:#b800ee;stop-opacity:1;"
+         style="stop-color:#bf616a;stop-opacity:1;"
          offset="0"
          id="stop22" />
       <stop
@@ -71,7 +72,7 @@
     <linearGradient
        id="linearGradient16">
       <stop
-         style="stop-color:#b800ee;stop-opacity:1;"
+         style="stop-color:#bf616a;stop-opacity:1;"
          offset="0"
          id="stop18" />
       <stop
@@ -169,14 +170,14 @@
      inkscape:deskcolor="#d1d1d1"
      showguides="true"
      inkscape:zoom="1.4142136"
-     inkscape:cx="244.30539"
+     inkscape:cx="244.65894"
      inkscape:cy="269.76123"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="1912"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg1" />
+     inkscape:current-layer="g29" />
   <rect
      style="fill:#ffffff;stroke:none;stroke-width:16.9407"
      id="rect1"
